@@ -1,0 +1,126 @@
+/* Admin Styles - AfterSale Service */
+.ass-wrap { max-width: 1200px; }
+.ass-wrap h1 { margin-bottom: 20px; }
+
+/* Dashboard Cards */
+.ass-dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.ass-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-right: 4px solid #ccc;
+}
+.ass-card h3 { margin: 0 0 8px; font-size: 14px; color: #666; }
+.ass-card-number { font-size: 42px; font-weight: 700; display: block; margin: 4px 0; }
+.ass-card p { margin: 0; color: #888; font-size: 13px; }
+.ass-card-blue { border-right-color: #2271b1; }
+.ass-card-blue .ass-card-number { color: #2271b1; }
+.ass-card-orange { border-right-color: #e67e22; }
+.ass-card-orange .ass-card-number { color: #e67e22; }
+.ass-card-red { border-right-color: #e74c3c; }
+.ass-card-red .ass-card-number { color: #e74c3c; }
+
+/* Search Form */
+.ass-search-form {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+.ass-search-form input[type="search"],
+.ass-search-form input[type="text"] {
+    min-width: 250px;
+}
+
+/* Badges */
+.ass-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+.ass-badge-green { background: #27ae60; }
+.ass-badge-blue { background: #2271b1; }
+.ass-badge-orange { background: #e67e22; }
+.ass-badge-red { background: #e74c3c; }
+.ass-badge-gray { background: #888; }
+
+/* Tables */
+.ass-table th { white-space: nowrap; }
+.ass-empty { text-align: center; padding: 30px !important; color: #888; }
+.ass-delete { color: #e74c3c !important; }
+
+/* Detail Grid */
+.ass-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.ass-detail-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.ass-detail-box h3 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+
+/* Warranty Box */
+.ass-warranty-active { border-color: #27ae60; background: #f0fff4; }
+.ass-warranty-expired { border-color: #e74c3c; background: #fff5f5; }
+
+/* Actions */
+.ass-actions {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.ass-actions .button { margin-left: 8px; }
+
+/* Quick Links */
+.ass-quick-links { margin-bottom: 30px; }
+.ass-quick-links .button { margin-left: 8px; }
+
+/* Shortcode Guide */
+.ass-shortcode-guide { margin-top: 20px; }
+.ass-shortcode-guide code {
+    background: #f0f0f1;
+    padding: 3px 8px;
+    border-radius: 3px;
+    direction: ltr;
+    display: inline-block;
+}
+
+/* SMS Settings */
+.ass-sms-events ul { list-style: none; padding: 0; }
+.ass-sms-events li { padding: 4px 0; }
+
+/* Pagination */
+.ass-pagination {
+    margin-top: 16px;
+    display: flex;
+    gap: 4px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .ass-detail-grid { grid-template-columns: 1fr; }
+    .ass-dashboard-cards { grid-template-columns: 1fr; }
+}
